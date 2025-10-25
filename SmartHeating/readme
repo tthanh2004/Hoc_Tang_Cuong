@@ -1,0 +1,13 @@
+1. Cài đặt thư viện 
+py -m pip install -r requirements.txt
+2. Sơ đồ biểu diễn quá trình huấn luyện
+py -m streamlit diagramAlgothrim.py
+
+Tài liệu tham khảo :
+PPO-Clip : https://spinningup.openai.com/en/latest/algorithms/ppo.html
+TRPO : https://spinningup.openai.com/en/latest/algorithms/trpo.html
+SAC : https://medium.com/@jiawei.kong/reinforcement-learning-tutorial-soft-actor-critic-sac-f0a097b328c3
+DDPG : https://spinningup.openai.com/en/latest/algorithms/ddpg.html
+
+
+Bài toán tham khảo : https://github.com/Cernewein/heating-RL-agent
